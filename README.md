@@ -9,3 +9,8 @@
 -	C++
 -	Adaptability
 -	Critical Thinking
+
+## Projects and Experiences
+- [Trash Sort](https://garrison-finke.github.io/trash-sort/)
+-- Game created for the Office of Sustainability. I was responsible for lives, scoring, sound effects, and visual effects.
+  
