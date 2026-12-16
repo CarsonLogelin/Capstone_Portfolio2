@@ -27,3 +27,5 @@
 - [Computer Graphics Lighting Assignment](https://elijahparkos.github.io/cg-illumination/)
   - Assingment in Computer Graphics which had starter code to establish a scene, but we were responsible for implementing Gouraud and Phong Shading as well as the creation of our own scenes. I worked on the implentation of Phong shading, as well as the creation of multiple scenes, the ability to move lights, and creating a custom mesh.
 ![Image of heart in the middle of concrete pillars](/Portfolio_Images/CG_Project_Image.png)
+
+## [Resume](https://drive.google.com/file/d/1DRxNtlKw5e8cg_I49jMN9rPlFKAnn31g/view?usp=sharing)
