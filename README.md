@@ -14,6 +14,8 @@
 - [Trash Sort](https://garrison-finke.github.io/trash-sort/)
   - Game created for the Office of Sustainability. I was responsible for lives, scoring, sound effects, and visual effects.
   - One thing we wanted to have in this project was some form of visual feedback while playing the game. Initially, the idea was to have a pop-up detailing where the trash was supposed to go. In the process of creating this, I ran into a problem. The methods I was trying to use caused the game to not function properly. This was devastating as a large chunk of what we wanted the project to be relied on this; however, we ended up discussing it and decided that maybe a pop-up wasn’t the best path forward. One of main things people dislike about playing any game is being interrupted, and that is exactly what the pop-up was going to do. So, we pivoted and shifted towards the screen flashing a certain color to better communicate if you were right or wrong. This resulted in a game that was much more engaging and enjoyable to play.
+![Trash Sort screen with a green flash](/Portfolio_Images/Trash_Sort_Correct_Image.png)
+![Trash Sort screen with a red flash](/Portfolio_Images/Trash_Sort_Incorrect_Image.png)
 - [Color By Numbers](https://elijahparkos.github.io/CISC375-Assignment2-ColorByNumbers/)
   - Simple color by numbers game. I worked on a majority of the CSS and making the site responsive. I also created a couple of the images.
 ![Image of Color By Numbers webpage](/Portfolio_Images/Color_By_Numbers_Image.png)
