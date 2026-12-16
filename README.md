@@ -18,6 +18,7 @@
 ![Trash Sort screen with a red flash](/Portfolio_Images/Trash_Sort_Incorrect_Image.png)
 - [Color By Numbers](https://elijahparkos.github.io/CISC375-Assignment2-ColorByNumbers/)
   - Simple color by numbers game. I worked on a majority of the CSS and making the site responsive. I also created a couple of the images.
+  - This project was a group project for web development course. Initially, my group decided on our ideas, but we failed to communicate the work that all of us would being. This resulted in us meeting at a later date and discovering that multiple members had worked on implementing the same thing. This was wasted time that could have been better suited focusing on other features. We realized then that we need to better effectively communicate what each of us planned on doing and that we needed a platform to communicate this. So we created a group chat where we could reach each other outside of class and delegate tasks. This resulted in us being able to work a lot more efficiently as there was no longer any repeat work. It also enabled us to communicate if we were having any issues that we needed help with.
 ![Image of Color By Numbers webpage](/Portfolio_Images/Color_By_Numbers_Image.png)
 - [Socialism and Homestead](https://uofstthomasmn-my.sharepoint.com/personal/loge8175_stthomas_edu/Documents/PHIL231_Midterm_Paper.pdf)
   - Paper I wrote for my Philosophies of Social Justice course that analyzes the events of the Homestead strike through a Socialist lens.
