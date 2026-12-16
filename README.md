@@ -23,4 +23,4 @@
   - Project for World Cinema where we had to curate a selection of films and connect them to a common theme. I looked at the works of Satoshi Kon and discussed the ways art impacts us and art in a world with AI.
 - [Computer Graphics Lighting Assignment](https://elijahparkos.github.io/cg-illumination/)
   - Assingment in Computer Graphics which had starter code to establish a scene, but we were responsible for implementing Gouraud and Phong Shading as well as the creation of our own scenes. I worked on the implentation of Phong shading, as well as the creation of multiple scenes, the ability to move lights, and creating a custom mesh.
-![Image of heart in the middle of concrete pillars](/Portfolio_Images/CG_Project_Image/)
+![Image of heart in the middle of concrete pillars](/Portfolio_Images/CG_Project_Image.png)
